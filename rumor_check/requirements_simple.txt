@@ -1,0 +1,8 @@
+# 极简版依赖（仅核心功能）
+# 不含文件处理功能
+streamlit==1.32.2
+langchain==0.1.10
+langchain-community==0.0.28
+pydantic==2.6.1
+python-dotenv==1.0.1
+markdown==3.5.1
